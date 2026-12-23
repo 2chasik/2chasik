@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hyunjun Park
 
-<!--
-**2chasik/2chasik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Eng. in Electrical and Electronic Engineering, Konkuk University
 
-Here are some ideas to get you started:
+Interested in visually guided manipulation and robot motion control.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [CoffeeBara · NOCO](https://github.com/2chasik/coffeebara_noco)
+
+Automated equipment that separates cup holders and lids, washes cups, and stacks them by size.
+
+3D modeling · mechanical fabrication · control firmware · YOLO11-based cup recognition
